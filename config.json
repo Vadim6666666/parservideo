@@ -1,0 +1,23 @@
+{
+    "src": "D:/видео/плесецк апрель",
+    "dst": "D:/видео/плесецк апрель/DC/Новая папка",
+    "url": "https://dc.t-ctx.net/deliveries/news/?start_date=2026-02-04&end_date=2026-04-10&start_time=00%3A00&end_time=23%3A59&created_start_time=00%3A00&created_end_time=23%3A59&sort=delivery_start_desc&validation_statuses=ne-podtverzhden&has_video=no&ai_processed=&test_flight=no&device_types=71&is_archived=no&has_drop=&has_logs=&drone_returned=&workday_start=0",
+    "login": " yurist2msd",
+    "password": "gUCB28affR",
+    "crop_mode": "end",
+    "crop_merge": true,
+    "loop": "on",
+    "train": "off",
+    "crop_tenths": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+    ]
+}
